@@ -6,27 +6,33 @@
  "features": [
   [
    "Works offline",
-   "Codes are made on your phone."
+   "Codes are made on your phone.",
+   "plane"
   ],
   [
    "Add accounts",
-   "Scan a QR code or type the setup key."
+   "Scan a QR code or type the setup key.",
+   "qrcode"
   ],
   [
    "App lock",
-   "PIN, pattern or fingerprint."
+   "PIN, pattern or fingerprint.",
+   "fingerprint"
   ],
   [
    "Encrypted backup",
-   "Protected by your own password."
+   "Protected by your own password.",
+   "lock"
   ],
   [
    "Password generator",
-   "8 to 64 characters."
+   "8 to 64 characters.",
+   "key"
   ],
   [
    "English and Tamil",
-   "With light and dark themes."
+   "With light and dark themes.",
+   "language"
   ]
  ],
  "shots": [
