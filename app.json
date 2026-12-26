@@ -1,0 +1,81 @@
+{
+ "name": "Authenticator",
+ "category": "Security",
+ "tagline": "Two-step login codes that work offline.",
+ "icon": "assets/icon-512.png",
+ "features": [
+  [
+   "Works offline",
+   "Codes are made on your phone."
+  ],
+  [
+   "Add accounts",
+   "Scan a QR code or type the setup key."
+  ],
+  [
+   "App lock",
+   "PIN, pattern or fingerprint."
+  ],
+  [
+   "Encrypted backup",
+   "Protected by your own password."
+  ],
+  [
+   "Password generator",
+   "8 to 64 characters."
+  ],
+  [
+   "English and Tamil",
+   "With light and dark themes."
+  ]
+ ],
+ "shots": [
+  [
+   "assets/screenshots/01-home.png",
+   "Home"
+  ],
+  [
+   "assets/screenshots/02-add-account.png",
+   "Add account"
+  ],
+  [
+   "assets/screenshots/03-password-generator.png",
+   "Password generator"
+  ],
+  [
+   "assets/screenshots/04-backup-restore.png",
+   "Backup and restore"
+  ],
+  [
+   "assets/screenshots/06-settings.png",
+   "Settings"
+  ],
+  [
+   "assets/screenshots/08-home-dark.png",
+   "Dark theme"
+  ]
+ ],
+ "shotsNote": "Rendered illustrations with sample accounts.",
+ "privacy": [
+  [
+   "What we collect",
+   "Nothing. The app has no internet permission, analytics, ads or tracking."
+  ],
+  [
+   "Storage",
+   "Accounts are encrypted with AES-256-GCM, with the key in the Android Keystore."
+  ],
+  [
+   "Camera and images",
+   "Used to read the QR codes you choose to scan."
+  ],
+  [
+   "Backups",
+   "Encrypted with your password. We cannot recover it."
+  ],
+  [
+   "Clipboard",
+   "Other apps may read copied codes."
+  ]
+ ]
+}
